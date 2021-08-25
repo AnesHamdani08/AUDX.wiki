@@ -1,5 +1,6 @@
 _*by order of appearance_
 # Title Bar
+![TitleBar Dark](https://raw.githubusercontent.com/AnesHamdani08/AUDX/main/Extras/Screenshots/TT_1.png)
  - File
    - Add
    - Load From
@@ -64,11 +65,13 @@ _*by order of appearance_
  - Theme
  - Quick Access
 # Home Screen
+![Home Screen](https://raw.githubusercontent.com/AnesHamdani08/AUDX/main/Extras/Screenshots/HM_1.png)
  - Most Played
  - Random Selection
  - Lyrics
  - Song Info
 # Playlist Screen
+![Playlist Screen](https://raw.githubusercontent.com/AnesHamdani08/AUDX/main/Extras/Screenshots/PL_1.png)
  - Current Song
  - Playlist
  - View controls
@@ -79,13 +82,16 @@ _*by order of appearance_
    - Clear
    - Edit Mode
 # Visualiser Screen
+![Plugin Visualiser](https://github.com/AnesHamdani08/AUDX/blob/main/Extras/Screenshots/VIS_3PLUG.gif?raw=true)
  - Main View
 # Libray Screen
+![Library](https://github.com/AnesHamdani08/AUDX/blob/main/Extras/Screenshots/LIB_1.png?raw=true)
  - Tracks
  - Artists
  - Years
  - Favourites
 # Bottom Panel
+![Bottom Panel](https://github.com/AnesHamdani08/AUDX/blob/main/Extras/Screenshots/BP_1.png?raw=true)
  - Song Cover
  - Song Title
  - Song Artist
