@@ -13,7 +13,7 @@ _*By order of appearance_
  - Library Browsing 
  - Drag/Drop
 # AUDX
- - Remote Playback : YouTube, SoundCloud, URL
+ - Remote Playback : YouTube, SoundCloud, URL, [Support Platforms](https://github.com/AnesHamdani08/AUDX/wiki/Youtube-DL-Supported-Platforms)
  - Sleep Timer
  - Winamp DSP Support
  - MusicBrainz
