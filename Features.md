@@ -1,0 +1,49 @@
+_*By order of appearance_
+# Standard(Available in most players)
+ - Tags Manager
+ - FX
+ - SFX(Visualization)
+ - Library Manager
+ - Playlists Manager
+ - Feed
+   - Most Played Songs
+   - Random Selection
+ - Quick Playlist Management
+ - Powerful Visualization Engine
+ - Library Browsing 
+ - Drag/Drop
+# AUDX
+ - Remote Playback : YouTube, SoundCloud, URL
+ - Sleep Timer
+ - Winamp DSP Support
+ - MusicBrainz
+ - Stream Downloader (IDMan Support)
+ - DLNA/Upnp
+ - A-B Loop
+ - Live Lyrics
+ - Double Output
+ - UFD Easy Playback
+ - Search
+ - Notifications
+ - Themes: Light, Dark, System Theme
+ - Quick Access
+ - Taskbar Info
+   - Progress
+   - State
+   - Controls
+   - Custom Thumbnail
+ - System Tray Notification
+ - Global Hotkeys
+ - Discord RPC
+ - Background Selector
+ - Audio Fading
+ - Output Selector
+ - Gapless Playback
+ - Startup Action
+   - Resume Session
+   - Start Over
+ - Multi/Single Instance(s)
+ - Preview Player
+ - Library Caching For Faster Access
+ - Notification TTS
+ - Notification Filters
