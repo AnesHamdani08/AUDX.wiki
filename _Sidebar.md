@@ -1,8 +1,8 @@
-1. Welcome Page
-2. Features
-3. How does it work
-4. UI
-5. Customization
-6. Developer Mode
-7. Feedback
-8. Conclusion
+1. [Welcome Page](https://github.com/AnesHamdani08/AUDX/wiki)
+2. [Features](https://github.com/AnesHamdani08/AUDX/wiki/Features)
+3. [How does it work](https://github.com/AnesHamdani08/AUDX/wiki/How-does-it-work)
+4. [UI](https://github.com/AnesHamdani08/AUDX/wiki/UI)
+5. [Customization](https://github.com/AnesHamdani08/AUDX/wiki/Customization)
+6. [Developer Mode](https://github.com/AnesHamdani08/AUDX/wiki/Developer-Mode)
+7. [Feedback](https://github.com/AnesHamdani08/AUDX/wiki/Feedback)
+8. [Conclusion](https://github.com/AnesHamdani08/AUDX/wiki/Conclusion)
